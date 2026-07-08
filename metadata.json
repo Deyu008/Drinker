@@ -1,0 +1,6 @@
+{
+  "name": "按时喝水",
+  "description": "提醒我按时喝水并在手机上推送通知的应用程序",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
